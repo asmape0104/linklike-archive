@@ -12,3 +12,5 @@
 
 出典: https://github.com/asmape0104/linklike-archive/blob/main/docs/hasunosora.md
 
+- 大賀美沙知（おおがみ さち）: 呼称 沙知・沙知先輩。要約で話題に登場する人物。呼称の一致だけで配信の出演者とは判断しない。
+
