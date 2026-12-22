@@ -1,6 +1,6 @@
 # With×MEETS 一覧
 
-Link! Like! Archiveは非公式アーカイブ。With×MEETS 395件、2023-04-17〜2026-03-30。要約収録 277件。全配信の網羅を保証しない。
+Link! Like! Archiveは非公式アーカイブ。With×MEETS 395件、2023-04-17〜2026-03-30。要約収録 303件。全配信の網羅を保証しない。
 
 - [103期 (127件)](https://linklike-archive.asmape.tech/ai/withmeets/103.md)
 - [104期 (130件)](https://linklike-archive.asmape.tech/ai/withmeets/104.md)
